@@ -87,7 +87,7 @@ model.train(data='dataset.yaml', epochs=100, imgsz=640)
 [Key achievements and 2-3 future directions, e.g., Deploy to Raspberry Pi for IoT.]
 
 ## Installation
-1. Clone repo: `git clone https://github.com/yourusername/CSC173-DeepCV-YourLastName`
+1. Clone repo: `git clone https://github.com/yourusername/your-csc173-repository/final-project/`
 2. Install deps: `pip install -r requirements.txt`
 3. Download weights: See `models/` or run `download_weights.sh` [web:22][web:25]
 
@@ -102,5 +102,5 @@ albumentations
 [2] Deng, J., et al. "ImageNet: A large-scale hierarchical image database," CVPR, 2009. [web:25]
 
 ## GitHub Pages
-View this project site: [https://jjmmontemayor.github.io/CSC173-DeepCV-Montemayor/](https://jjmmontemayor.github.io/CSC173-DeepCV-Montemayor/) [web:32]
+View this project site: [https://jjmmontemayor.github.io/csc173-1s-2026/final-project/](https://jjmmontemayor.github.io/csc173-1s-2026/final-project/) [web:32]
 
